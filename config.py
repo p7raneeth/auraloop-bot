@@ -16,8 +16,6 @@ class Settings(BaseSettings):
     OTP_EXPIRY_SECONDS: int = 300  # 5 minutes
     OTP_LENGTH: int = 6
 
-    # Anthropic
-    ANTHROPIC_API_KEY: str = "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"
     # App
     APP_NAME: str = "Salon Booking API"
     DEBUG: bool = True
